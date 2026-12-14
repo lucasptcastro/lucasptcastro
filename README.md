@@ -33,7 +33,11 @@ I like to talk about any kind of subject. Let's grab a coffee and talk about cra
 | ![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=lucasptcastro&theme=nord_dark) | ![](https://github-readme-streak-stats.herokuapp.com/?user=lucasptcastro&hide_border=true&date_format=M%20j%5B%2C%20Y%5D&background=2D3742&stroke=2D3742&ring=6bbbca&fire=6bbbca&currStreakNum=fff&sideNums=6bbbca&currStreakLabel=6bbbca&sideLabels=fff&dates=fff) |
 | :-: | :-: |
 
-![Snake animation](https://raw.githubusercontent.com/lucasptcastro/lucasptcastro/output/github-contribution-grid-snake.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lucasptcastro/lucasptcastro/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lucasptcastro/lucasptcastro/output/github-contribution-grid-snake.svg" />
+  <img alt="Snake animation" src="https://raw.githubusercontent.com/lucasptcastro/lucasptcastro/output/github-contribution-grid-snake.svg" />
+</picture>
 
 <a href="#">
   <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=FFF0DC&height=120&section=footer"/>
