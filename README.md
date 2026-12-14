@@ -2,7 +2,7 @@
   <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=FFF0DC&height=120&section=header"/>
 </a>
 
-![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=D66D10&size=35&center=true&vCenter=true&width=1000&lines=Hi,+I'm+Lucas;I'm+a+Mobile+Developer;Be+Welcome!+ツ)
+![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=4a77e7&size=35&center=true&vCenter=true&width=1000&lines=Hi,+I'm+Lucas;I'm+a+FullStack+Developer;Be+Welcome!+ツ)
 
 ##
 
