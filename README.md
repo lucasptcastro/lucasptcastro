@@ -1,5 +1,5 @@
 <a href="#">
-  <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=FFF0DC&height=120&section=header"/>
+  <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=dee8fb&height=120&section=header"/>
 </a>
 
 ![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=4a77e7&size=35&center=true&vCenter=true&width=1000&lines=Hi,+I'm+Lucas;I'm+a+FullStack+Developer;Be+Welcome!+ツ)
@@ -40,5 +40,5 @@ I like to talk about any kind of subject. Let's grab a coffee and talk about cra
 </picture>
 
 <a href="#">
-  <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=FFF0DC&height=120&section=footer"/>
+  <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=dee8fb&height=120&section=footer"/>
 </a>
